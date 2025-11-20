@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+    <style>
+        body {
+            font-family: arial, san-serif;
+            background: #ebf1f9;
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+        }
+        form {
+            background: #f0eeee;
+            padding: 25px;
+            width:450px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0,1);
+            display: flex;
+            flex-wrap: wrap;
+            gap:15px;
+            justify-content: space-between;
+        }
+
+        label {
+            width: 100%;
+            font-weight: bold;
+            color: #282727;
+            align-items: center;
+        }
+
+        input[type=text], 
+        input[type=email],
+        input[type=number],
+        input[type=date],
+        select{
+            width:100%;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            padding: 12px;
+            font-size: 15px;
+            background: #fafafa;
+        }
+
+        .inline-group {
+            width: 100%;
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .inline-group label {
+            width: auto;
+            font-weight: normal;
+        }
+
+        input[type=submit] {
+            width: 100%;
+            padding: 12px;
+            background: #007bff;
+            color: white;
+            border: none;
+            font-size: 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.2s;
+            margin-top: 10px;
+        }
+
+        input[type=submit]:hover {
+            background: #005fcc;
+        }
+        
+        .full-row {
+            flex: 100%;
+            margin-bottom: 10px;
+        }
+
+        @media screen and (max-width: 600px) {
+            label,
+            input,
+            select {
+                flex: 100%;
+                min-width: 100%;
+            }
+        }
+    </style>
+
+<body>
+    <form action="/action_page.php">
+        <label for="Text">Name</label>
+        <input type="text" id="Text" name="name" placeholder="Your name...">
+        <label for="Email">Email</label>
+        <input type="email" id="Email" name="email" placeholder="Enter your gmail here">
+        <label for="Num">Number</label>
+        <input type="text" id="Num" name="number">
+
+        <div class="full-row">
+            <input type="radio" id="male" name="Gender" value="Male">
+            <label for="male">Male</label><br>
+            <input type="radio" id="female" name="Gender" value="Female">
+            <label for="female">Female</label><br>
+            <input type="radio" id="none" name="Gender" value="none">
+            <label for="none">Prefer not to tell</label>
+        </div>
+
+        <div class="inline-group">
+            <label for="checkbox">Subscribe to newsletter</label>
+            <input type="checkbox" id="checkbox" name="checkbox">
+        </div>
+
+        <label for="birthday">Birthdate:</label>
+        <input type="date" id="birthday" name="birthday">
+
+        <label for="country">Country</label>
+        <select id="country" name="country">
+            <option value="cambodia">Cambodia</option>
+            <option value="china">China</option>
+            <option value="usa">USA</option>
+        </select>
+        
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
